@@ -1,0 +1,42 @@
+<!doctype html>
+<html class="no-js" lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Example</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Place favicon.ico in the root directory -->
+
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+    <body>
+     
+     <div id="main">
+        <h1>Vue Dragable For</h1>
+
+        <a href="index.html">See basic example</a>
+       
+        <h2>Dragable list 1</h2>
+        <div>
+            <div v-dragable-for="element in list1" options='{"group":"people"}'>{{element.name}}</div>
+         </div>
+
+        <h2>Dragable list 2</h2>
+        <div>
+            <div v-dragable-for="element in list2" options='{"group":"people"}'>{{element.name}}</div>
+         </div>
+
+        <button @click="add">Add</button>
+        <button @click="replace">Replace</button>
+
+        <script type="text/javascript" src="..\libs\vue\dist\vue.js"></script>
+        <script type="text/javascript" src="..\libs\lodash\lodash.js"></script>
+        <script type="text/javascript" src="..\libs\Sortable\Sortable.js"></script>
+        <script type="text/javascript" src="src\vuedragablefor.js"></script>
+        <script type="text/javascript" src="script\complex.js"></script>
+
+    </div>
+    </body>
+</html>
