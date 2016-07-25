@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Example</title>
+        <title>Example two lists</title>
         <meta name="description" content="">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -17,9 +17,9 @@
         <div class="drag">
             <h2>List 1 v-dragable-for</h2>
             <div class="dragArea" >
-                <template v-dragable-for="element in list1" options='{"group":"people"}'>
-                    <p>{{element.name}}</p>
-                </template>
+                <div v-dragable-for="element in list1" options='{"group":"people"}'>
+                    {{element.name}}
+                </div>
              </div>
 
             <h2>List 2 v-dragable-for</h2>
@@ -31,16 +31,17 @@
         <div class="normal">
             <h2>List 1 v-for</h2>
             <div>
-                <div v-for="element in list1" options='{"group":"people"}'>{{element.name}}</div>
+                <div v-for="element in list1" >{{element.name}}</div>
              </div>
 
             <h2>List 2 v-for</h2>
             <div>
-                <div v-for="element in list2" options='{"group":"people"}'>{{element.name}}</div>
+                <div v-for="element in list2" >{{element.name}}</div>
             </div>
         </div>
 
         <a href="index.html">See basic example</a>
+        <a href="complex-clone.html">See clone element example</a>
 
         <script type="text/javascript" src="..\libs\vue\dist\vue.js"></script>
         <script type="text/javascript" src="..\libs\lodash\lodash.js"></script>
