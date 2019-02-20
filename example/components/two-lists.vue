@@ -60,6 +60,7 @@ import draggable from "@/components/Vuedraggable";
 import rawDisplayer from "./raw-displayer.vue";
 
 export default {
+  name: "two-lists",
   components: {
     draggable,
     rawDisplayer
