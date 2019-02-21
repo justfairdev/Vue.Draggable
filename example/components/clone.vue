@@ -2,7 +2,7 @@
   <div class=" justify-content-center jumbotron">
     <div class="row">
       <div class="col-3">
-        <h3>Draggable for list 1</h3>
+        <h3>Draggable 1</h3>
         <draggable
           class="dragArea list-group"
           :list="list1"
@@ -14,13 +14,13 @@
             v-for="(element, index) in list1"
             :key="element.name"
           >
-            {{ element.name }} {{ index }}
+            {{ element.name }}
           </div>
         </draggable>
       </div>
 
       <div class="col-3">
-        <h3>Draggable for list 2</h3>
+        <h3>Draggable 2</h3>
         <draggable
           class="dragArea list-group"
           :list="list2"
@@ -32,7 +32,7 @@
             v-for="(element, index) in list2"
             :key="element.name"
           >
-            {{ element.name }} {{ index }}
+            {{ element.name }}
           </div>
         </draggable>
       </div>
