@@ -13,7 +13,7 @@
         </thead>
         <draggable v-model="list" :element="'tbody'">
           <tr v-for="item in list" :key="item.name">
-            <th scope="row">{{ item.id }}</th>
+            <td scope="row">{{ item.id }}</td>
             <td>{{ item.name }}</td>
             <td>{{ item.sport }}</td>
           </tr>
