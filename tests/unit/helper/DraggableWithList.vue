@@ -1,5 +1,5 @@
 <template>
-  <draggable :list="array">
+  <draggable :list="array" tag="span">
     <div
       v-for="item in array"
       :key="item"
