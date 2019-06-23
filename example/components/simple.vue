@@ -7,8 +7,14 @@
           role="group"
           aria-label="Basic example"
         >
-          <button class="btn btn-secondary" @click="add">Add</button>
-          <button class="btn btn-secondary" @click="replace">Replace</button>
+          <button
+            class="btn btn-secondary"
+            @click="add"
+          >Add</button>
+          <button
+            class="btn btn-secondary"
+            @click="replace"
+          >Replace</button>
         </div>
 
         <div class="form-check">
@@ -18,7 +24,10 @@
             v-model="enabled"
             class="form-check-input"
           />
-          <label class="form-check-label" for="disabled">DnD enabled</label>
+          <label
+            class="form-check-label"
+            for="disabled"
+          >DnD enabled</label>
         </div>
       </div>
     </div>
@@ -31,6 +40,7 @@
         :disabled="!enabled"
         class="list-group"
         ghost-class="ghost"
+        :move="checkMove"
         @start="dragging = true"
         @end="dragging = false"
       >
@@ -44,7 +54,11 @@
       </draggable>
     </div>
 
-    <rawDisplayer class="col-3" :value="list" title="List" />
+    <rawDisplayer
+      class="col-3"
+      :value="list"
+      title="List"
+    />
   </div>
 </template>
 
@@ -80,6 +94,9 @@ export default {
     },
     replace: function() {
       this.list = [{ name: "Edgard", id: id++ }];
+    },
+    checkMove: function(e) {
+      window.console.log("Future index: " + e.draggedContext.futureIndex);
     }
   }
 };
